@@ -10,6 +10,8 @@ O sistema original é usado no dia a dia por um microempreendedor do ramo de ham
 
 PHP · MySQL · JavaScript · Bootstrap
 
+![Painel administrativo da hamburgueria, com dados de demonstração](assets/portfolio/restaurant-case-painel.jpg)
+
 ### [SaúdeFlow](https://github.com/l-pEtrick-l/saudeflow)
 
 Projeto acadêmico da Global Solution FIAP. A plataforma simula um fluxo de orientação, fila virtual e acompanhamento por protocolo, com interfaces para pacientes e equipes da unidade. A demonstração usa dados simulados e não presta atendimento médico.
@@ -17,6 +19,8 @@ Projeto acadêmico da Global Solution FIAP. A plataforma simula um fluxo de orie
 React · TypeScript · FastAPI · SQLAlchemy · PostgreSQL
 
 [Experimentar a demonstração](https://saudeflow-fiap.onrender.com/) · [Ver o código e as instruções](https://github.com/l-pEtrick-l/saudeflow#readme)
+
+![Painel da UPA no SaúdeFlow, com dados simulados](assets/portfolio/saudeflow-painel-upa.jpg)
 
 ### [Steam API Web](https://github.com/l-pEtrick-l/SteamAPI)
 
