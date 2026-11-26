@@ -1,5 +1,9 @@
 # Bryan Petrick
 
+<div align="center">
+  <img width="1500" height="500" alt="Image" src="https://github.com/user-attachments/assets/5945a0f8-4fd0-4ca1-9e4f-6024328e181f" />
+</div>
+
 Estudo Engenharia da Computação na FIAP e tenho formação técnica em Desenvolvimento de Sistemas. Trabalho com aplicações web e gosto de transformar tarefas manuais em fluxos que as pessoas conseguem usar no dia a dia.
 
 ## Projetos em destaque
