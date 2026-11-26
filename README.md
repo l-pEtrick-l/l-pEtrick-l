@@ -1,72 +1,29 @@
+# Bryan Petrick
 
+Estudo Engenharia da Computação na FIAP e tenho formação técnica em Desenvolvimento de Sistemas. Trabalho com aplicações web e gosto de transformar tarefas manuais em fluxos que as pessoas conseguem usar no dia a dia.
 
+## Projetos em destaque
 
+### [Restaurant Case Study](https://github.com/l-pEtrick-l/restaurant-case-study)
 
-<h1 align="center">
-   Olá, eu sou Bryan Petrick 👋
-</h1>
-<div align="center">
-  <img width="1500" height="500" alt="Image" src="https://github.com/user-attachments/assets/5945a0f8-4fd0-4ca1-9e4f-6024328e181f" />
-</div>
-<h2 align="center">
-  Engenheiro da Computação em formação | Desenvolvedor Full Stack
-</h2>
+O sistema original é usado no dia a dia por um microempreendedor do ramo de hamburgueria para organizar a operação. O repositório público é uma **demonstração para portfólio**: usa dados fictícios e não se conecta à operação real.
 
-<p align="center">
-  🌐 English / Português - Brasil
-</p>
+PHP · MySQL · JavaScript · Bootstrap
 
-<h2 align="center">
-  🚀 Sobre mim
-</h2>
+### [SaúdeFlow](https://github.com/l-pEtrick-l/saudeflow)
 
-Desenvolvedor focado em aplicações web utilizando PHP, JavaScript, HTML, CSS e MySQL.  
-Tenho interesse em criar soluções eficientes e melhorar processos através da tecnologia.
+Projeto acadêmico da Global Solution FIAP. A plataforma simula um fluxo de orientação, fila virtual e acompanhamento por protocolo, com interfaces para pacientes e equipes da unidade. A demonstração usa dados simulados e não presta atendimento médico.
 
-Atualmente evoluindo minhas habilidades em Node.js, React e Python, com foco em desenvolvimento de aplicações modernas e escaláveis.
+React · TypeScript · FastAPI · SQLAlchemy · PostgreSQL
 
+[Experimentar a demonstração](https://saudeflow-fiap.onrender.com/) · [Ver o código e as instruções](https://github.com/l-pEtrick-l/saudeflow#readme)
 
-<h2 align="center">
-  📂 Projetos em destaque
-</h2>
+### [Steam API Web](https://github.com/l-pEtrick-l/SteamAPI)
 
-🔹 **Steam API Web (em desenvolvimento)**
-Sistema web que consome dados da Steam, com integração de API e interface dinâmica.
+Aplicação web que integra dados da Steam em uma interface de consulta. No projeto, coordeno uma equipe de sete desenvolvedores, organizo a divisão de tarefas e apoio o desenvolvimento full stack.
 
-👥 Atuando como líder técnico de uma equipe com 7 desenvolvedores, sendo responsável pela organização do projeto, divisão de tarefas e suporte no desenvolvimento full stack.
+O código e a documentação estão no repositório do projeto.
 
-<h2 align="center">
-  🚧 Projeto em andamento, já disponível para visualização.
+## Contato
 
-➡️ https://steamapi.kesug.com/
-</h2>
-
-
-<h2 align="center">
- 📫 Contato
-</h2>
-
-<div align="center">
- <a href = "https://t.me/bryanpetrick"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" target="_blank"></a>  
-<a href = "mailto:www.bryanpetrick@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/bryan-petrick-40a32b289" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
-
-
-<h2 align="center">
- 🛠️ Tecnologias
-</h2>
-<div align="center">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-  <img alt="VSCode" src="https://img.shields.io/badge/VSCode-1f425f?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-</div>
-
-
-<h2 align="center">
- O próximo desafio é o que me move.
-</h2>
+[LinkedIn](https://www.linkedin.com/in/bryan-petrick-40a32b289) · [E-mail](mailto:www.bryanpetrick@gmail.com) · [Telegram](https://t.me/bryanpetrick)
